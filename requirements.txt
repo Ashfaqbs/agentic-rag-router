@@ -1,0 +1,13 @@
+weaviate-client==4.9.6
+sentence-transformers==3.3.1
+pypdf==5.1.0
+fastmcp==0.4.1
+groq==0.13.1
+python-dotenv==1.0.1
+pydantic==2.10.4
+pydantic-settings==2.7.0
+pytest==8.3.4
+pytest-mock==3.14.0
+pytest-asyncio==0.24.0
+streamlit==1.40.2
+graphviz==0.21
